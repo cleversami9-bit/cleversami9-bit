@@ -2,6 +2,8 @@
 
 AI undergraduate at Aqaba University, working on Arabic NLP, retrieval systems and Python services.
 
+**All twenty projects, with the live demos and the numbers behind them, are on one page: [cleversami9-bit.github.io/Jason-portfolio](https://cleversami9-bit.github.io/Jason-portfolio/)**
+
 ## Focus
 
 - Arabic text: normalisation, classification and retrieval built around how people actually write.
