@@ -31,6 +31,12 @@ AI undergraduate at Aqaba University, working on Arabic NLP, retrieval systems a
 - Services and tooling: FastAPI, uvicorn, Docker, pytest, ruff, mypy, GitHub Actions
 - Front end: plain HTML/CSS/JS, RTL layout, localStorage, accessible components
 
+## Certifications
+- HCCDA-AI, Huawei ICT Academy, December 2026 (certificate code ICT20261210000054)
+- Operating Systems Basics, Cisco Networking Academy via University of Jordan-IT, December 2026 (credential ID afd9b4d9-c861-4b63-b7af-51ba88a009bc)
+- Machine Learning for Beginners, SoloLearn, December 2025 (credential CC-AKKI0G3Q)
+- Vibe Coding, SoloLearn, December 2025 (credential CC-E9XDYHYG)
+
 ## What is real here
 
 The code is mine and it runs. The evaluation numbers come from held-out splits and checked-in gold sets, not from a lucky single run, and each README says which parts are simplified.
