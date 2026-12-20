@@ -2,6 +2,8 @@
 
 AI undergraduate at Aqaba University, working on Arabic NLP, retrieval systems and Python services.
 
+Most of these repositories were built during one concentrated build period in December 2026.
+
 **All twenty projects, with the live demos and the numbers behind them, are on one page: [cleversami9-bit.github.io/Jason-portfolio](https://cleversami9-bit.github.io/Jason-portfolio/)**
 
 ## Focus
