@@ -1,6 +1,8 @@
-### I build Arabic NLP and retrieval tools in Python.
+### I build Arabic NLP and retrieval systems in Python.
 
-AI student at Aqaba University in Jordan. I work on the part of Arabic NLP that is actually hard: spelling variants, diacritics, and text people write the way they speak. Every project below is a small service with tests, a checked-in evaluation, and its failures written down.
+Most Arabic text online is written the way people speak: no diacritics, three ways to spell the same alef, digits in two alphabets. I build the parts that deal with that, and I keep them honest: each project ships with tests, a checked-in evaluation, and the failures written down instead of hidden.
+
+I study artificial intelligence at Aqaba University in Jordan. The code here is mine.
 
 **Now**
 
@@ -18,7 +20,19 @@ AI student at Aqaba University in Jordan. I work on the part of Arabic NLP that 
 
 All twenty projects, with their live demos: [cleversami9-bit.github.io/Jason-portfolio](https://cleversami9-bit.github.io/Jason-portfolio/)
 
-![Python](https://img.shields.io/badge/Python-1f2937?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-1f2937?style=flat-square&logo=fastapi&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-1f2937?style=flat-square&logo=scikitlearn&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1f2937?style=flat-square&logo=docker&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1f2937?style=flat-square&logo=javascript&logoColor=white) [![GitHub](https://img.shields.io/badge/GitHub-1f2937?style=flat-square&logo=github&logoColor=white)](https://github.com/cleversami9-bit) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1f2937?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jason-sami/) [![Portfolio](https://img.shields.io/badge/Portfolio-1f2937?style=flat-square&logo=googlechrome&logoColor=white)](https://cleversami9-bit.github.io/Jason-portfolio/) [![Email](https://img.shields.io/badge/Email-1f2937?style=flat-square&logo=gmail&logoColor=white)](mailto:jason.sami.tawfik@gmail.com)
+**Skills**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Certifications**
+
+HCCDA-AI, Huawei ICT Academy, December 2026 · Operating Systems Basics, Cisco Networking Academy, December 2026 · Machine Learning for Beginners, SoloLearn, December 2025
+
+**Links**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-1f2937?style=flat-square&logo=googlechrome&logoColor=white)](https://cleversami9-bit.github.io/Jason-portfolio/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-1f2937?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jason-sami/) [![Email](https://img.shields.io/badge/Email-1f2937?style=flat-square&logo=gmail&logoColor=white)](mailto:jason.sami.tawfik@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-1f2937?style=flat-square&logo=github&logoColor=white)](https://github.com/cleversami9-bit)
 
 Open to internships and junior software and ML roles. Email is the fastest way to reach me: **jason.sami.tawfik@gmail.com**
 
