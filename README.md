@@ -28,7 +28,7 @@ All twenty projects, with their live demos: [cleversami9-bit.github.io/Jason-por
 
 **Certifications**
 
-HCCDA-AI, Huawei ICT Academy, December 2026 · Operating Systems Basics, Cisco Networking Academy, December 2026 · Machine Learning for Beginners, SoloLearn, December 2025
+HCCDA-AI, Huawei ICT Academy, December 2026 · HCIA-AI Solution V1.0 - Certificate of Completion, Huawei ICT Academy, December 2026 · Operating Systems Basics, Cisco Networking Academy, December 2026 · Machine Learning for Beginners, SoloLearn, December 2025
 
 **Links**
 
